@@ -64,7 +64,7 @@ The fastest way to get a working Pharo environment: image \(an object space with
 
 ### Installation
 
-Installation instructions are available within the documentation: [https://pharo-project.github.io/pharo-launcher/installation/](https://pharo-project.github.io/pharo-launcher/installation/)
+Installation instructions are available within the documentation: [https://pharo-project.github.io/pharo-launcher/latest/installation/](https://pharo-project.github.io/pharo-launcher/latest/installation/)
 </div>
 
 </div>
