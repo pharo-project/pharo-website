@@ -1,7 +1,7 @@
 {
 "title": "Contribute - Propose a fix",
 "layout": "default",
-"publishDate" : "2019-02-12"
+"publishDate" : "2026-12-09"
 }
 
 <div class="teaser">
@@ -23,7 +23,7 @@ To submit a fix:
 - do a Pull Request in the development branch. For a full description, see [here](https://github.com/pharo-project/pharo/wiki/Contribute-a-fix-to-Pharo).
 
 You can also contribute to Pharo by proposing enhancements following the same process. 
-Note that all code submitted to the Pharo repositories is licensed under the [MIT license](http://opensource.org/licenses/MIT). Do not forget to sign the [license agreement](http://files.pharo.org/media/PharoSoftwareDistributionAgreement.pdf).
+Note that all code submitted to the Pharo repositories is licensed under the [MIT license](http://opensource.org/licenses/MIT). 
 
 ### CI checking your submission
 
